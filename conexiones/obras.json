@@ -1,0 +1,45 @@
+{
+    "obras": [
+        {
+            "id": "persona",
+            "titulo": "Persona",
+            "autor": "Ingmar Bergman",
+            "anio": 1966,
+            "tipo": "cine",
+            "estado": "publicado",
+            "url": "../cine/persona.html"
+        },
+        {
+            "id": "el-silencio",
+            "titulo": "El silencio",
+            "autor": "David Le Breton",
+            "anio": 1997,
+            "tipo": "ensayo",
+            "estado": "exploracion",
+            "url": null
+        },
+        {
+            "id": "la-pasion",
+            "titulo": "La pasión según G. H.",
+            "autor": "Clarice Lispector",
+            "anio": 1964,
+            "tipo": "ficcion",
+            "estado": "exploracion",
+            "url": null
+        }
+    ],
+    "conexiones": [
+        {
+            "source": "persona",
+            "target": "el-silencio",
+            "concepto": "Silencio y comunicación",
+            "pregunta": "¿Qué comunica el silencio con independencia de la voluntad de quien calla?"
+        },
+        {
+            "source": "persona",
+            "target": "la-pasion",
+            "concepto": "Identidad y representación",
+            "pregunta": "¿Qué queda de nosotros cuando se descompone la representación que hemos construido de nosotros mismos?"
+        }
+    ]
+}

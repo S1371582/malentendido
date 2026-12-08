@@ -1,0 +1,186 @@
+
+/* CONTENEDOR DEL MAPA */
+
+#mapa-conexiones {
+    width: 100%;
+    margin: 20px auto 30px;
+    overflow: hidden;
+    border: 1px solid var(--lineas);
+}
+
+#mapa-conexiones svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    cursor: grab;
+}
+
+#mapa-conexiones svg:active {
+    cursor: grabbing;
+}
+
+
+/* LÍNEAS DE CONEXIÓN */
+
+.enlace {
+    stroke: #555555;
+    stroke-width: 1;
+}
+
+
+/* CONCEPTOS */
+
+.concepto {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    fill: #999999;
+    paint-order: stroke;
+    stroke: var(--fondo);
+    stroke-width: 8px;
+    stroke-linejoin: round;
+    transition: fill 0.3s;
+}
+
+.concepto:hover,
+.concepto:focus-visible {
+    fill: #ffffff;
+}
+
+
+/* NODOS Y OBRAS */
+
+.nodo circle {
+    transition: r 0.3s, stroke 0.3s;
+}
+
+.nodo:hover circle,
+.nodo:focus-visible circle {
+    r: 9px;
+    stroke: #ffffff;
+}
+
+.titulo-obra {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-style: italic;
+    fill: var(--texto);
+    transition: fill 0.3s;
+}
+
+.nodo:hover .titulo-obra {
+    fill: #ffffff;
+}
+
+.autor-obra {
+    font-size: 12px;
+    fill: var(--texto-secundario);
+}
+
+.nodo.exploracion .titulo-obra {
+    fill: #b5b5b5;
+}
+
+
+/* LEYENDA */
+
+.leyenda {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 25px 0 40px;
+    color: var(--texto-secundario);
+    font-size: 12px;
+}
+
+.leyenda > span {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.punto {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border: 1px solid #dddddd;
+    border-radius: 50%;
+}
+
+.punto.publicado {
+    background-color: #dddddd;
+}
+
+.punto.exploracion {
+    background-color: transparent;
+}
+
+
+/* DETALLE DE LAS CONEXIONES */
+
+#detalle-conexion {
+    max-width: 720px;
+    margin: 40px auto 0;
+    padding: 30px 0;
+    border-top: 1px solid var(--lineas);
+}
+
+#detalle-conexion h3 {
+    margin: 0 0 15px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+#detalle-conexion p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+#detalle-conexion .pregunta {
+    margin-top: 25px;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--texto);
+}
+
+
+/* ADAPTACIÓN A MÓVILES */
+
+@media (max-width: 700px) {
+
+    #mapa-conexiones svg {
+        height: 420px;
+    }
+
+    .titulo-obra {
+        font-size: 28px;
+    }
+
+    .autor-obra {
+        font-size: 18px;
+    }
+
+    .concepto {
+        font-size: 18px;
+    }
+
+    .leyenda {
+        gap: 18px;
+        font-size: 11px;
+    }
+
+    #detalle-conexion {
+        margin-top: 25px;
+        padding: 25px 0;
+    }
+
+    #detalle-conexion .pregunta {
+        font-size: 19px;
+    }
+}
+.concepto {
+    display: none;
+}

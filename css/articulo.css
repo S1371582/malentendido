@@ -1,0 +1,39 @@
+/* Plantilla editorial de los artículos */
+.articulo {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 45px 24px 80px;
+}
+.imagen-apertura { margin: 0 0 38px; }
+.imagen-apertura img { display: block; width: 100%; height: auto; }
+.imagen-apertura figcaption { margin-top: 10px; font-size: 12px; color: var(--texto-secundario); }
+.lectura {
+    max-width: 720px;
+    margin: 0 auto;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 19px;
+    line-height: 1.8;
+    overflow-wrap: break-word;
+}
+.lectura h2 { font: 400 32px Arial, Helvetica, sans-serif; margin: 0 0 8px; }
+.lectura .ficha { font: 15px Arial, Helvetica, sans-serif; color: var(--texto-secundario); margin: 0 0 32px; }
+.lectura p { margin: 0 0 1.35em; }
+.lectura blockquote {
+    margin: 28px 0;
+    padding-left: 22px;
+    border-left: 1px solid #555;
+    color: #d0d0d0;
+    font-style: italic;
+}
+.lectura .epigrafe { margin-bottom: 42px; }
+.epigrafe footer { font: 14px Arial, Helvetica, sans-serif; color: var(--texto-secundario); }
+.referencias { margin-top: 55px; padding-top: 25px; border-top: 1px solid var(--lineas); font-size: 15px; color: var(--texto-secundario); }
+.referencias h3 { font: 400 17px Arial, Helvetica, sans-serif; color: var(--texto); }
+.referencias p { margin-bottom: 8px; }
+.referencias a { color: inherit; text-underline-offset: 4px; }
+.enlace-conexiones { display: inline-block; margin-top: 30px; font-family: Arial, Helvetica, sans-serif; }
+@media (max-width: 700px) {
+    .articulo { padding: 28px 20px 50px; }
+    .lectura { font-size: 17px; line-height: 1.75; }
+    .lectura blockquote { padding-left: 15px; }
+}

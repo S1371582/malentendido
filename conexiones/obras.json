@@ -20,12 +20,12 @@
         },
         {
             "id": "la-pasion",
-            "titulo": "La pasión según G. H.",
-            "autor": "Clarice Lispector",
-            "anio": 1964,
-            "tipo": "ficcion",
-            "estado": "exploracion",
-            "url": null
+           "titulo": "La pasión según G. H.",
+           "autor": "Clarice Lispector",
+           "anio": 1964,
+           "tipo": "ficcion",
+           "estado": "publicado",
+        "url": "../literatura/la-pasion-segun-gh.html"
         }
     ],
     "conexiones": [

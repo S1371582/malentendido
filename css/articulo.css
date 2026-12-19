@@ -37,3 +37,33 @@
     .lectura { font-size: 17px; line-height: 1.75; }
     .lectura blockquote { padding-left: 15px; }
 }
+
+/* Fragmentos literarios */
+
+.fragmentos {
+    margin-top: 45px;
+    padding-top: 20px;
+    border-top: 1px solid var(--lineas);
+}
+
+.fragmentos blockquote {
+    margin: 35px 0;
+}
+
+.fragmentos blockquote p {
+    margin-bottom: 8px;
+}
+
+.fragmentos blockquote footer {
+    font: 13px Arial, Helvetica, sans-serif;
+    color: var(--texto-secundario);
+}
+
+/* Fórmulas matemáticas */
+
+.formula {
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.3em;
+    margin: 30px 0;
+}

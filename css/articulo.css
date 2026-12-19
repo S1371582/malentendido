@@ -67,3 +67,25 @@
     font-size: 1.3em;
     margin: 30px 0;
 }
+
+/* Esquema conceptual */
+
+.esquema-conceptual {
+    margin: 45px 0;
+    padding: 0;
+}
+
+.esquema-conceptual svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.esquema-conceptual figcaption {
+    margin-top: 0;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: var(--texto-secundario);
+}
